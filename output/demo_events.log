@@ -1,0 +1,42 @@
+    0.0s  EVENT    AP1 + ATHR engaged (ALT 10000 ft, 250 kt)
+    0.0s  MEMO     AP1 ENGAGED
+    0.0s  MEMO     ATHR ENGAGED
+    5.0s  EVENT    FCU: HDG 090, ALT 14000 ft, V/S +2500 fpm
+   96.8s  MEMO     ALT* (capture)
+  117.6s  MEMO     ALT (hold)
+  125.0s  EVENT    CREW ERROR: ATHR off + thrust idle, FCU ALT 20000 ft V/S +3000
+  125.0s  MEMO     ATHR OFF
+  164.7s  MEMO     ALPHA PROT
+  164.7s  WARNING  AP OFF - ALPHA PROT
+  185.0s  EVENT    PILOT: full aft sidestick (stall attempt)
+  186.1s  MEMO     A.FLOOR - TOGA THRUST
+  186.1s  MEMO     A.FLOOR / TOGA LK
+  195.0s  EVENT    PILOT: release, hand-fly level
+  196.4s  CLEAR    ALPHA PROT
+  200.0s  EVENT    PILOT: ATHR reset, SPD 250 kt
+  200.0s  MEMO     ATHR OFF
+  200.0s  MEMO     ATHR ENGAGED
+  200.0s  CLEAR    A.FLOOR / TOGA LK
+  240.0s  EVENT    PILOT: full right sidestick
+  243.2s  WARNING  BANK ANGLE
+  243.6s  MEMO     BANK LIMIT
+  250.0s  EVENT    PILOT: sidestick released
+  250.0s  CLEAR    BANK LIMIT
+  251.7s  CLEAR    BANK ANGLE
+  258.0s  EVENT    PILOT: roll wings level, back to HDG 090
+  280.0s  EVENT    PILOT: AP1 re-engaged
+  280.0s  MEMO     AP1 ENGAGED
+  298.4s  MEMO     ALT (hold)
+  300.0s  EVENT    FAULT: ADIRU 1 AoA vane stuck (+12 deg)
+  301.0s  CAUTION  ADIRU 1 ALPHA REJECTED
+  320.0s  EVENT    FAULT: ADIRU 2 air-data part failed
+  320.0s  CAUTION  FLIGHT CONTROL LAW -> ALTERNATE
+  320.0s  WARNING  AP OFF - LAW RECONFIGURATION
+  320.0s  CAUTION  F/CTL ALTN LAW (PROT LOST)
+  340.0s  EVENT    FAULT: one aileron hydraulic channel lost
+  340.0s  CAUTION  F/CTL AILERON DEGRADED
+  350.0s  EVENT    PILOT: hand-fly turn to HDG 180
+  390.0s  EVENT    FAULT: all three IR (inertial) parts failed
+  390.0s  CAUTION  FLIGHT CONTROL LAW -> DIRECT
+  390.0s  CAUTION  F/CTL DIRECT LAW - USE MAN PITCH TRIM
+  390.0s  CLEAR    F/CTL ALTN LAW (PROT LOST)
